@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lidar</title>
+<meta name="description" content="Lidar finds specialists and checks that they can do the work. Hire them, or have them build the data your models learn from.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <a class="logo" href="#top" aria-label="Lidar, back to top">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 26A23 23 0 0 1 26 3M11 26a15 15 0 0 1 15-15"/><circle cx="23" cy="23" r="4.500"/></svg>
+    Lidar
+  </a>
+  <nav aria-label="Main">
+    <a href="#hiring">Hiring</a>
+    <a href="#data">Data</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <canvas id="scan" role="img" aria-label="A laser scan of a crowd, drawn in black dots. One person stands out in red, inside a wireframe box."></canvas>
+    <div class="words">
+      <h1><span>Experts for your team.</span> <span>Data for your models.</span></h1>
+      <p>Lidar finds specialists and checks that they can do the work. Hire them, or have them build the data your models learn from.</p>
+      <div class="go">
+        <a class="btn" href="#hiring">Hire an expert</a>
+        <a class="btn line" href="#data">See the data</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="hiring" id="hiring">
+    <div class="top">
+      <h2>Hiring</h2>
+      <p>Tell us what has to get done. We come back with a short list of people who have shown us they can do it.</p>
+    </div>
+    <div class="brief">
+      <figure>
+        <figcaption>An example brief</figcaption>
+        <blockquote>We need a structural biologist who can tell a real density map from noise, and explain the difference to engineers.</blockquote>
+        <p>Contract, ten hours a week</p>
+      </figure>
+      <ol>
+        <li><h3>We write the test first</h3><p>For this brief, that means a set of maps where some of the features are only noise.</p></li>
+        <li><h3>Candidates do the work</h3><p>They mark what they trust, what they don’t, and why. A specialist in the same field reads the answers.</p></li>
+        <li><h3>You meet the short list</h3><p>You see each person’s answers beside their background, then decide who to talk to.</p></li>
+      </ol>
+    </div>
+    <p class="types">Full-time, part-time and contract roles.</p>
+  </section>
+
+  <section class="data" id="data">
+    <div class="top">
+      <h2>Data</h2>
+      <p>The same specialists write the tasks, decide what a good answer looks like, and mark where a model goes wrong.</p>
+    </div>
+    <div class="work">
+      <dl>
+        <div><dt>Training data</dt><dd>Worked answers and corrections, written by people who do the job.</dd></div>
+        <div><dt>RL environments</dt><dd>Real workflows rebuilt as places where an agent can act and be scored.</dd></div>
+        <div><dt>Evaluations</dt><dd>Tasks with a clear pass mark, so you know what your model can’t do yet.</dd></div>
+      </dl>
+      <div class="task" id="task">
+        <p class="ask">One step in this answer is wrong. Which one would you mark?</p>
+        <p class="q">Make 2 mL of a 50 µM solution from a 10 mM stock.</p>
+        <div class="steps" role="group" aria-label="Steps in the model's answer"></div>
+        <p class="note" role="status">Pick a step to see what a chemist would say.</p>
+        <p class="small">Example task</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 Lidar</span>
+  <nav aria-label="Footer"><a href="#hiring">Hiring</a><a href="#data">Data</a><a href="#top">Back to top</a></nav>
+</footer>
+
+<script src="scan.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
