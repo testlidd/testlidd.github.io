@@ -58,7 +58,7 @@ dd{color:#c9c9c9;margin-top:5px;max-width:26em}
 .note{margin-top:18px;min-height:4.7em}
 .small{font-size:14px;color:var(--soft)}
 
-footer nav{flex-wrap:wrap}
+footer nav{flex-wrap:wrap;row-gap:0}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 24px;padding:26px var(--side);background:var(--hot)}
 
 /* Pricing page */
